@@ -1,0 +1,56 @@
+<!-- html code for the shopping cart page,  -->
+<!-- it lists all the items in the users shopping cart --> 
+<!-- displays the total and the checkout button -->
+<!-- contributors: Fatema Y. -->
+<!-- date: 11/23/26 -->
+<!doctype html> 
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>eShopping Website</title>
+    <!-- adding a font style from google fonts, we chose roboto condensed -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- linking the html to style.css -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <!-- formatting the header -->
+      <header class="header">
+        <h1 class="special-h1">Shopping Cart</h1>
+        <a class="brand" href="homePage.html">Whole Eats Shopping</a>
+      </header>
+      <!-- the search bar and capturing input -->
+      <form action="searchPage.html" method="GET" class="search-form">
+        <input
+          type="search"
+          id="site-search"
+          name="q"
+          placeholder="Search produce..."
+          aria-label="Search produce..."
+          required
+        />
+      </form>
+
+      <main>
+        <!-- listing product, showing image, cost and certain descriptions -->
+        <!-- <div class="product-grid" id="product-grid"></div> -->
+        <div class="product-grid" id="cart-items"></div>
+        <button class="checkout-button" id="checkout-button" type="button">
+          Checkout with Total: 
+        <span class="cart-total" id="cart-total">$0.00</span>
+        </button>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+

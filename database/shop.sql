@@ -133,21 +133,23 @@ INSERT INTO category
 VALUES ('Fruits');
 
 --add items to the database
-INSERT INTO item 
-(item_name, sku_num, quantity, cost, category_id) 
-VALUES ('Apple', 415, 10, 0.99, (SELECT category_id FROM category WHERE category_name = 'Fruits'));
- 
-INSERT INTO item 
-(item_name, sku_num, quantity, cost, category_id) 
-VALUES ('Carrots', 416, 15, 1.99, (SELECT category_id FROM category WHERE category_name = 'Vegetables'));
+INSERT INTO item (item_name, sku_num, quantity, cost, category_id)
+VALUES ('Broccoli', 1, 20, 1.99, (SELECT category_id FROM category WHERE category_name = 'Vegetables'));
 
-INSERT INTO item 
-(item_name, sku_num, quantity, cost, category_id) 
-VALUES ('Broccoli', 417, 20, 0.75, (SELECT category_id FROM category WHERE category_name = 'Vegetables'));
+INSERT INTO item (item_name, sku_num, quantity, cost, category_id)
+VALUES ('Apples', 2, 20, 2.99, (SELECT category_id FROM category WHERE category_name = 'Fruits'));
 
-INSERT INTO item 
-(item_name, sku_num, quantity, cost, category_id) 
-VALUES ('Bananas', 418, 40, 0.20, (SELECT category_id FROM category WHERE category_name = 'Fruits'));
+INSERT INTO item (item_name, sku_num, quantity, cost, category_id)
+VALUES ('Bananas', 3, 20, 0.99, (SELECT category_id FROM category WHERE category_name = 'Fruits'));
+
+INSERT INTO item (item_name, sku_num, quantity, cost, category_id)
+VALUES ('Oranges', 4, 20, 3.49, (SELECT category_id FROM category WHERE category_name = 'Fruits'));
+
+INSERT INTO item (item_name, sku_num, quantity, cost, category_id)
+VALUES ('Kiwi', 5, 20, 3.99, (SELECT category_id FROM category WHERE category_name = 'Fruits'));
+
+INSERT INTO item (item_name, sku_num, quantity, cost, category_id)
+VALUES ('Tomatoes', 6, 20, 2.49, (SELECT category_id FROM category WHERE category_name = 'Vegetables'));
 
 --create a cart, uses hardcoded cart id
 INSERT INTO cart 

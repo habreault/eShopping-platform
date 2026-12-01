@@ -1,8 +1,9 @@
 /* setting the style settings for all html files */
 /* contributors: Hailey B. and Fatema Y. */
+/* date:  10/24/26  */
 * {
   box-sizing: border-box;
-}
+} 
 
 body {
   margin: 0;
@@ -28,6 +29,11 @@ input:focus-visible {
   outline: 3px solid #34c759;
   outline-offset: 4px;
 }
+/*formatting for a disabled button */
+.add-button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
 
 /* adjusting settings of the main page */
 .page {
@@ -42,7 +48,7 @@ input:focus-visible {
   position: relative;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-between; 
   min-height: 105px;
   padding-right: 73px;
 }
@@ -181,6 +187,43 @@ h1 {
   color: #fff;
   font-size: 12px;
 }
+
+.cart-button {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    background-color: #000;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.checkout-button {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    background-color: #000;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.quantity-controls {
+  text-align: center;
+  gap: 12px;
+  display: flex;
+  justify-content: space-between; 
+}
+.quantity-button {
+  border-radius: 6px;
+}
+
 
 /* css styles specific to SIGN IN and CREATE ACCOUNT */
 

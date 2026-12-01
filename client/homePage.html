@@ -1,6 +1,8 @@
 <!-- html code for main shopping page -->
+<!-- contains features such as the search bar, allows log in/sign in -->
 <!-- contributors: Hailey B. and Fatema Y. -->
-<!doctype html>
+<!-- date:  10/24/26 -->
+<!doctype html> 
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -21,7 +23,7 @@
     <div class="page">
       <!-- formatting the header -->
       <header class="header">
-        <a class="brand" href="./">Whole Eats Shopping</a>
+        <a class="brand" href="homePage.html">Whole Eats Shopping</a>
 
         <h1>Home Page</h1>
         <!-- adding the sign in and create account bottuns -->
@@ -37,7 +39,7 @@
         </nav>
       </header>
       <!-- the search bar and capturing input -->
-      <form action="/search" method="GET" class="search-form">
+      <form action="searchPage.html" method="GET" class="search-form">
         <input
           type="search"
           id="site-search"
@@ -51,6 +53,9 @@
       <main>
         <!-- listing product, showing image, cost and certain descriptions -->
         <div class="product-grid" id="product-grid"></div>
+        <a href="shoppingCart.html" class="cart-button">
+          Shopping Cart
+        </a>
       </main>
     </div>
 
