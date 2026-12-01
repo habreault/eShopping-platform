@@ -1,0 +1,30 @@
+<!--
+  this file is Maven's project file (this is similar to package.json in Node).
+  It names the project, sets the Java version, and lists the libraries
+  aka dependencies that Maven should download so the code can compile and run.
+-->
+
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>com.eshop</groupId>
+  <artifactId>eshop</artifactId>
+  <version>0.1.0</version>
+
+  <!-- these are Build settings, it will compile for Java 21 -->
+  <properties>
+    <maven.compiler.release>21</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+
+   <dependencies>
+    <dependency> <!--SQLite JDBC Driver, this lets java talk to the .dbfile
+                    source is from https://github.com/xerial/sqlite-jdbc?tab=readme-ov-file -->
+      <groupId>org.xerial</groupId>
+      <artifactId>sqlite-jdbc</artifactId>
+      <version>3.51.2.0</version>
+    </dependency>
+  </dependencies>
+</project>
