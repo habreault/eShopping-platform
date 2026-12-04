@@ -3,8 +3,7 @@ package eShop;
  * This file contains the Item class that has the sku number, name, 
  * the methods, etc regarding the items sold at the eShop website. 
  * contributors: Fatema Y. 
- * 
- * 
+ * date: 11/18/2026
  */
 import java.time.LocalDate;
 
@@ -13,8 +12,8 @@ public class Item {
   private int skuNum; 
   private String itemName; 
   private int quantity; 
-  private double cost; 
-  private Category itemType; 
+  private double price; 
+  private Category itemType;
   private LocalDate expiration; 
   
   //methods the belong to Item
@@ -23,7 +22,7 @@ public class Item {
     this.skuNum = sku; 
     this.itemName = name; 
     this.quantity = q; 
-    this.cost = c;
+    this.price = c;
     this.itemType = type; 
     this.expiration = exp; 
   }
@@ -34,7 +33,7 @@ public class Item {
     this.skuNum = cartItem.skuNum;
     this.itemName = cartItem.itemName;
     this.quantity = cartQuantity; 
-    this.cost = cartItem.cost;
+    this.price = cartItem.price;
     this.itemType = cartItem.itemType;
     this.expiration = cartItem.expiration;
   }
@@ -44,7 +43,7 @@ public class Item {
   }
   
   public double getPrice() {
-    return cost; 
+    return price; 
   }
   
   public String getItemName() {
@@ -61,16 +60,13 @@ public class Item {
   
   //NECESSARY??
   public void setPrice(double price) {
-    cost = price; 
+	  price = price; 
   }
   
-  //changes the quantity of the item in the inventory 
-  //if the item is less than 0, it will not change the quantity
   public void setQuantity(int quan) {
     if(quan >= 0)
       quantity = quan; 
   }
-  
   
   //decrements/updates the quantity after item sold
   public void decreaseQuantity(int sold) {
